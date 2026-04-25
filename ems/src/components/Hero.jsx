@@ -21,7 +21,7 @@ const Hero = () => {
            Simplify Your Events with Ease
         </h2>
         <p className="text-lg text-gray-700 mb-8">
-        Easily organize events, register participants, and handle everything in between  all with a single platform
+       Easily organize events, register participants, and handle everything in between  all with a single platform 
         </p>
 
         <div className="flex flex-col sm:flex-row justify-center gap-4">
