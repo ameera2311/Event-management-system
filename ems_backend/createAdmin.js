@@ -11,8 +11,8 @@ mongoose.connect(process.env.MONGO_URI)
   .catch(err => console.error(err));
 
 async function createAdmin() {
-  const email = 'admin@college.com';
-  const plainPassword = 'admin123';
+  const email = '****';
+  const plainPassword = '***';
 
   const existing = await Admin.findOne({ email });
   if (existing) {
